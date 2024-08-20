@@ -1,0 +1,2 @@
+# LMOFreeform
+type lmofreeform_service, system_server_service, service_manager_type;
